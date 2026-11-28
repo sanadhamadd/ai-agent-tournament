@@ -2,5 +2,6 @@ version: 2
 updates:
   - package-ecosystem: pip   # requirements.txt
     directory: /
+    versioning-strategy: increase-if-necessary   # only widen a range when a new version falls outside it
     schedule:
       interval: weekly
